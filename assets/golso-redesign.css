@@ -1,4 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Estedad:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500&display=swap');
+400;500;600;700&family=Playfair+Display:wght@400;500&display=swap');
 :root{--obsidian:#1b1015;--ink:#2a1c20;--ivory:#f5eee7;--champagne:#c7a477;--taupe:#aa9689;--forest:#3f1b28;--muted:#81736d;--line:rgba(199,164,119,.28);--wine:#401522;--wine-deep:#1c1015;--wine-mid:#682b3b;--cream:#f4eee6;--paper:#e9dfd3;--gold:#c7a477}
 html{scroll-behavior:smooth}
 body{font-family:Vazirmatn,Tahoma,sans-serif;background:var(--cream);color:var(--ink)}
@@ -24,3 +25,10 @@ h1,h2,h3,.display-title,.hero-title,.page-title{font-family:Vazirmatn,"Playfair 
 img{color:transparent}
 @media(max-width:900px){.header{background:rgba(28,16,21,.92)}.nav{background:#211318}.mobile-menu{border-color:rgba(199,164,119,.55);color:var(--cream)}}
 @media(max-width:640px){.page-hero:after{inset:9px}.page-title{line-height:1.45}}
+
+/* GOLSO typography: Persian text uses Estedad throughout the site. */
+html,body,button,input,textarea,select{font-family:'Estedad',Tahoma,sans-serif!important}
+body *:not(.logo):not(.wordmark):not(.serif):not(.display-title):not(.hero-title):not(.page-title){font-family:'Estedad',Tahoma,sans-serif}
+h1,h2,h3,h4,h5,h6,p,li,label,small,strong,em,blockquote,.copy,.hero-copy,.nav-link,.work-meta,.service,.footer{font-family:'Estedad',Tahoma,sans-serif}
+.logo,.wordmark,.serif,.display-title,.hero-title{font-family:'Playfair Display','Estedad',Georgia,serif}
+.logo small,.wordmark small{font-family:'Estedad',Tahoma,sans-serif}
