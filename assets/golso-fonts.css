@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Estedad:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500&display=swap');
+/* Persian typography across all GOLSO pages */
+html,body,button,input,textarea,select{font-family:'Estedad',Tahoma,sans-serif!important}
+body{font-family:'Estedad',Tahoma,sans-serif!important}
+h1,h2,h3,h4,h5,h6,p,li,label,small,strong,em,blockquote,nav,footer,section,article,figcaption,td,th{font-family:'Estedad',Tahoma,sans-serif}
+.logo,.wordmark,.serif,.display-title,.hero-title{font-family:'Playfair Display','Estedad',Georgia,serif}
+.logo small,.wordmark small{font-family:'Estedad',Tahoma,sans-serif}
