@@ -168,6 +168,35 @@ button{font:inherit}
 </style>
 <link rel="stylesheet" href="assets/golso-fonts.css">
 <link rel="stylesheet" href="/Golso/assets/golso-inner-cinematic.css?v=2">
+<style id="golso-header-responsive-fix">
+/* Fix: keep the complete desktop-style header visible on tablet and mobile */
+.header{position:absolute!important;top:0;left:0;right:0;width:100%;z-index:300;background:rgba(242,234,225,.94)!important;border-bottom:1px solid rgba(167,123,67,.22)!important;backdrop-filter:blur(12px)}
+.header>.wrap.nav{display:flex!important;visibility:visible!important;opacity:1!important;min-height:84px!important;height:auto!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;padding:7px 12px!important}
+.header .brand{display:flex!important;visibility:visible!important;flex:0 0 112px!important;width:112px!important;height:70px!important;order:3!important}
+.header .brand img{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important}
+.header .golso-main-nav{display:flex!important;visibility:visible!important;opacity:1!important;position:static!important;flex:1 1 auto!important;min-width:0!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:clamp(5px,1.5vw,16px)!important;max-height:none!important;overflow:visible!important;padding:0!important;margin:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+.header .golso-main-nav>a{display:block!important;white-space:nowrap!important;padding:7px 2px!important;font-size:clamp(9px,1.55vw,13px)!important;color:#3d3028!important}
+.header .golso-main-nav .nav-book{display:block!important;flex:none!important;border:1px solid var(--gold)!important;border-radius:28px!important;padding:8px 11px!important;font-size:clamp(9px,1.45vw,12px)!important}
+.header .golso-main-nav .nav-more{display:block!important;flex:none!important}
+.header .golso-main-nav .nav-more summary{display:block!important;white-space:nowrap!important;padding:7px 2px!important;font-size:clamp(9px,1.45vw,12px)!important}
+.header .menu.mobile-menu{display:none!important}
+@media(max-width:650px){
+ .header>.wrap.nav{min-height:76px!important;padding:5px 8px!important;gap:4px!important}
+ .header .brand{flex:0 0 72px!important;width:72px!important;height:62px!important;order:3!important}
+ .header .menu.mobile-menu{display:flex!important;order:0!important;flex:0 0 38px!important;width:38px!important;height:38px!important;align-items:center!important;justify-content:center!important;padding:0!important;border-radius:50%!important;font-size:19px!important;background:transparent!important}
+ .header .golso-main-nav{order:2!important;flex:1 1 auto!important;gap:clamp(2px,1vw,5px)!important;justify-content:space-evenly!important}
+ .header .golso-main-nav>a{font-size:clamp(8px,2.25vw,10px)!important;padding:6px 1px!important}
+ .header .golso-main-nav>a[href*="index.html"]{display:none!important}
+ .header .golso-main-nav>a[href*="about.html"]{display:none!important}
+ .header .golso-main-nav .nav-book{font-size:clamp(8px,2.15vw,10px)!important;padding:7px 6px!important}
+ .header .golso-main-nav .nav-more{display:none!important}
+ .header .golso-main-nav.is-open{position:absolute!important;top:calc(100% + 5px)!important;right:9px!important;left:9px!important;z-index:350!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;gap:3px!important;max-height:calc(100svh - 100px)!important;overflow-y:auto!important;padding:13px 17px!important;background:rgba(247,240,232,.99)!important;border:1px solid rgba(167,123,67,.4)!important;border-radius:12px!important;box-shadow:0 16px 38px rgba(48,34,24,.2)!important}
+ .header .golso-main-nav.is-open>a{display:block!important;padding:10px 4px!important;font-size:14px!important;border-bottom:1px solid rgba(167,123,67,.17)!important}
+ .header .golso-main-nav.is-open .nav-more{display:block!important;width:100%!important}
+ .header .golso-main-nav.is-open .nav-more summary{font-size:14px!important;padding:10px 4px!important}
+ .header .golso-main-nav.is-open .nav-more-menu{position:static!important;display:grid!important;gap:6px!important;box-shadow:none!important;border:0!important;background:rgba(225,211,197,.55)!important;margin:3px 0 7px!important;padding:9px 12px!important}
+}
+</style>
 </head>
 <body>
 <header class="header">
