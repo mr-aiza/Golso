@@ -31,7 +31,7 @@ button{font:inherit}
 .menu{display:none;border:1px solid var(--gold);background:transparent;color:var(--ink);border-radius:30px;padding:9px 13px}
 .hero{height:min(805px,92vh);min-height:690px;position:relative;display:flex;align-items:center;overflow:hidden;background:#d9c9b9}
 .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
-.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(239,228,216,.92) 0%,rgba(239,228,216,.79) 29%,rgba(239,228,216,.16) 58%,rgba(239,228,216,.02) 100%),linear-gradient(0deg,rgba(91,58,35,.12),transparent 25%)}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(239,228,216,.66) 0%,rgba(239,228,216,.48) 30%,rgba(239,228,216,.08) 65%,rgba(239,228,216,.02) 100%),linear-gradient(0deg,rgba(91,58,35,.10),transparent 25%)}
 .hero:after{content:"";position:absolute;z-index:2;inset:12px;border:1px solid rgba(255,255,255,.52);pointer-events:none}
 .hero-inner{position:relative;z-index:3;width:min(1360px,calc(100% - 74px));margin:auto;padding-top:100px}
 .hero-copy{width:min(470px,48%);text-align:center;margin-right:auto;margin-left:4%;color:#392820}
@@ -73,6 +73,19 @@ button{font:inherit}
 @media(min-width:1500px){.hero{height:850px}.hero-copy{margin-left:7%}}
 @media(max-width:900px){.wrap{width:calc(100% - 42px)}.nav{height:94px}.brand{width:165px;height:90px}.links{gap:17px;font-size:12px}.book{padding:10px 16px!important}.hero-inner{width:calc(100% - 42px)}.hero-copy{width:48%;margin-left:0}.hero h1{font-size:clamp(38px,5.8vw,52px)}.hero p{font-size:14px}.hero-en{font-size:21px}.value{font-size:13px}.card-photo{height:280px}}
 @media(max-width:650px){.wrap{width:calc(100% - 30px)}.nav{height:78px}.brand{width:124px;height:72px}.links{display:none}.menu{display:block}.hero{height:760px;min-height:680px;max-height:88svh;align-items:flex-end}.hero-bg{object-position:58% center}.hero:before{background:linear-gradient(0deg,rgba(241,231,220,.97) 0%,rgba(241,231,220,.88) 43%,rgba(241,231,220,.14) 100%)}.hero:after{inset:7px}.hero-inner{width:calc(100% - 40px);padding:0 0 62px}.hero-copy{width:100%;max-width:430px;margin:0 auto}.hero h1{font-size:43px;line-height:1.48;margin-bottom:12px}.hero p{font-size:14px;line-height:2}.hero-en{font-size:22px;margin-top:17px}.hero-rule{margin:17px auto}.hero-button{padding:11px 24px}.value-grid{grid-template-columns:repeat(2,1fr);padding:15px 0}.value{min-height:112px;font-size:13px;padding:8px 10px;border-bottom:1px solid var(--line)}.value:nth-child(2){border-left:0}.value:nth-child(3),.value:nth-child(4){border-bottom:0}.value svg{width:33px;height:33px}.works{padding:25px 0 34px}.section-title{gap:12px;margin-bottom:22px}.section-title:before,.section-title:after{width:12vw}.section-title h2{font-size:27px}.cards{grid-template-columns:1fr;gap:16px}.card-photo{height:clamp(260px,78vw,390px)}.card-body{padding:12px 12px 16px}.card h3{font-size:17px}.card p{font-size:12px}.signature{gap:12px;padding:0 0 26px}.signature:before,.signature:after{width:45px}.signature span{font-size:15px}.footer{padding-top:25px}.footer-logo{width:100px;height:62px}.footer-nav{gap:14px;font-size:11px}.mobile-panel{position:absolute;display:none;top:76px;right:12px;left:12px;padding:18px 22px;background:rgba(246,239,231,.98);border:1px solid #c8ad8b;border-radius:12px;box-shadow:0 15px 30px #4c35251f;z-index:30}.mobile-panel.open{display:grid;gap:15px;font-size:14px}}
+/* Balanced hero image visibility and readable glass-like copy panel */
+@media(max-width:700px){
+ .hero{height:auto;min-height:760px;min-height:88svh;align-items:center}
+ .hero-bg{object-position:58% center;filter:saturate(1.04) brightness(1.02)}
+ .hero:before{background:linear-gradient(180deg,rgba(37,25,22,.12) 0%,rgba(37,25,22,.04) 35%,rgba(239,228,216,.12) 100%)}
+ .hero-inner{width:calc(100% - 34px);padding-top:104px;padding-bottom:58px}
+ .hero-copy{width:min(100%,470px);margin:0 auto;padding:25px 17px 28px;background:rgba(247,239,229,.76);border:1px solid rgba(255,255,255,.58);border-radius:5px;box-shadow:0 12px 40px rgba(47,31,24,.09);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+ .hero h1{font-size:clamp(39px,10.5vw,54px);line-height:1.48;margin-bottom:17px}
+ .hero p{font-size:14px;line-height:2.05}
+ .hero-en{font-size:clamp(20px,5.7vw,25px);margin-top:20px}
+ .hero-rule{margin:19px auto}
+ .hero-button{padding:12px 23px}
+}
 </style>
 <link rel="stylesheet" href="assets/golso-fonts.css">
 <link rel="stylesheet" href="/Golso/assets/golso-inner-cinematic.css?v=2">
