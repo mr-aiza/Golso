@@ -32,3 +32,8 @@ body *:not(.logo):not(.wordmark):not(.serif):not(.display-title):not(.hero-title
 h1,h2,h3,h4,h5,h6,p,li,label,small,strong,em,blockquote,.copy,.hero-copy,.nav-link,.work-meta,.service,.footer{font-family:'Estedad',Tahoma,sans-serif}
 .logo,.wordmark,.serif,.display-title,.hero-title{font-family:'Playfair Display','Estedad',Georgia,serif}
 .logo small,.wordmark small{font-family:'Estedad',Tahoma,sans-serif}
+
+/* Consistent brand emblem in every site header */
+.golso-logo-link{display:flex!important;align-items:center;justify-content:flex-start;line-height:0;text-decoration:none}
+.golso-brand-logo{display:block;width:clamp(88px,10vw,132px);height:auto;max-height:72px;object-fit:contain}
+@media(max-width:700px){.golso-brand-logo{width:88px;max-height:58px}}
