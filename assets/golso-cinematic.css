@@ -71,7 +71,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #b9a58e;outline-offset:4p
 /* Correct the sideways venue photograph (image 06) */
 .feature-photo img[src*="IMG_20261229_101336_191.jpg"],
 .golso-gallery-item img[src*="IMG_20261229_101336_191.jpg"]{
-  transform:rotate(-90deg) scale(1.18);
+  transform:rotate(90deg) scale(1.18);
   object-fit:cover;
 }
 
