@@ -121,3 +121,29 @@ button:focus-visible,a:focus-visible{outline:2px solid #a48b70!important;outline
  .footer-grid{grid-template-columns:1fr!important;gap:26px!important}
 }
 @media(prefers-reduced-motion:reduce){.golso-main-nav,.nav-more-menu{scroll-behavior:auto!important;transition:none!important}}
+
+/* Shared warm editorial identity across every public page */
+:root{
+ --obsidian:#eee5dc!important;--ink:#33251f!important;--ivory:#33251f!important;
+ --champagne:#ad8758!important;--taupe:#a69a89!important;--forest:#6f7968!important;
+ --muted:#75665b!important;--line:rgba(167,123,67,.28)!important;
+ --g-paper:#f1e8df!important;--g-ink:#33251f!important;--g-metal:#ad8758!important;
+}
+body,.site-shell,main{background:#f1e8df!important;color:#33251f!important}
+.page-hero{background:linear-gradient(135deg,#eee5dc 0%,#e7d9cc 55%,#f5eee7 100%)!important;color:#33251f!important;border-bottom:1px solid rgba(167,123,67,.2)}
+.page-hero .eyebrow,.page-hero p,.page-hero .display-title{color:#49372b!important}
+.dark-section{background:#e9ded3!important;color:#33251f!important}
+.dark-section p,.dark-section .section-intro{color:#75665b!important}
+.content-section{background:linear-gradient(180deg,#f4eee8,#eee4da)!important}
+.content-card,.form-panel,.project-card{background:rgba(255,252,247,.78)!important;border-color:rgba(167,123,67,.2)!important;color:#33251f!important}
+.content-card h3,.project-card h3,.section-heading,.display-title{color:#33251f!important}
+.content-card p,.project-card p,.section-intro{color:#75665b!important}
+.footer{background:#e7dbcf!important;color:#604b3d!important;border-top:1px solid rgba(167,123,67,.2)}
+.footer a{color:inherit}
+@media(max-width:760px){
+ .editorial-grid,.content-grid,.portfolio-grid{grid-template-columns:1fr!important;gap:25px!important}
+ .project-card:nth-child(n){margin-top:0!important}
+ .page-title{font-size:clamp(40px,11vw,64px)!important;line-height:1.2!important}
+ .section-pad{padding:65px 0!important}
+ .form-panel{padding:22px!important}
+}
