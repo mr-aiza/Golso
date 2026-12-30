@@ -165,3 +165,39 @@ body,.site-shell,main{background:#f1e8df!important;color:#33251f!important}
 .footer h4{color:#d7aeb0!important}
 .footer a:hover{color:#d7aeb0!important}
 button:focus-visible,a:focus-visible{outline-color:var(--g-wine)!important}
+
+
+/* SITE-WIDE ACCESSIBILITY AND CONTRAST FIXES — 30 Dec 2026 */
+:root{--g-wine:#793744;--g-wine-deep:#321b22;--g-ivory:#f5eee6;--g-champagne:#d2b58e}
+.footer{
+  background:linear-gradient(135deg,#29171d 0%,#3b2029 58%,#24171b 100%)!important;
+  color:#f8f0e9!important;
+  border-top:1px solid rgba(210,181,142,.48)!important;
+}
+.footer h2,.footer h3,.footer h4,.footer strong{color:#e2c6a4!important}
+.footer p,.footer li,.footer a,.footer small,.footer span{color:#f5eae2!important;opacity:1!important}
+.footer a:hover,.footer a:focus-visible{color:#e8c99f!important}
+.footer-logo,.footer img{opacity:1!important;filter:drop-shadow(0 2px 8px rgba(0,0,0,.2))}
+.footer .footer-contact,.footer .footer-nav{color:#f5eae2!important}
+.page-hero .eyebrow,.page-hero .section-kicker{color:#e0b5b6!important}
+.page-hero p,.page-hero .hero-copy{color:#fff7f0!important;opacity:1!important;text-shadow:0 1px 12px rgba(0,0,0,.22)}
+.page-hero:before{background:linear-gradient(90deg,rgba(23,14,16,.68),rgba(23,14,16,.20) 78%),linear-gradient(0deg,rgba(23,14,16,.42),rgba(23,14,16,.08))!important}
+.content-section .section-intro,.content-section .muted,.brief-note{color:#65574f!important}
+.nav-more-menu a{color:#382a25!important}
+@media(max-width:900px){
+ .header{isolation:isolate}
+ .golso-main-nav{background:#fbf5ee!important;color:#30231f!important}
+ .golso-main-nav .nav-link,.golso-main-nav>a:not(.btn-primary),.nav-more summary{color:#30231f!important}
+ .golso-main-nav .nav-book{color:#fff8f1!important;background:#793744!important;border-color:#793744!important}
+ .golso-main-nav.is-open{display:flex!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important}
+ .footer{padding:52px 0 28px!important}
+ .footer a,.footer p,.footer small{font-size:13px!important;line-height:2.2!important}
+}
+@media(max-width:560px){
+ .page-hero{background-color:#2b1d20!important}
+ .page-hero .container{max-width:100%}
+ .page-title{overflow-wrap:anywhere}
+ .footer-grid{grid-template-columns:1fr!important}
+ .footer-grid>div{min-width:0}
+ .footer-contact{overflow-wrap:anywhere}
+}
