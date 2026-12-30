@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300">
+<g fill="none" stroke="#b8a48b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M170 100 C95 12 35 108 90 170 C125 210 175 190 190 160 C160 180 120 160 120 130 C120 95 150 80 170 100Z"/>
+<path d="M175 160 C215 110 250 110 275 145 C250 150 230 170 220 190"/>
+<path d="M215 125 C230 100 250 90 270 105 C255 120 245 140 240 155"/>
+<path d="M200 165 C210 140 225 130 240 135"/>
+</g>
+<g fill="#b8a48b" opacity=".92">
+<circle cx="250" cy="90" r="8"/><circle cx="270" cy="82" r="6"/><circle cx="286" cy="99" r="7"/><circle cx="262" cy="112" r="6"/><circle cx="292" cy="120" r="5"/>
+<path d="M312 70v62m16-52v52m16-62v62" stroke="#b8a48b" stroke-width="3"/>
+</g>
+<text x="320" y="220" text-anchor="middle" fill="#b8a48b" font-family="Georgia,serif" font-size="82" letter-spacing="14">GOLSO</text>
+<text x="320" y="260" text-anchor="middle" fill="#b8a48b" font-family="Georgia,serif" font-size="20" letter-spacing="8">WEDDING EVENT DESIGN</text>
+</svg>
