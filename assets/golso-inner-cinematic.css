@@ -59,3 +59,22 @@ button:focus-visible,a:focus-visible{outline:2px solid #a48b70!important;outline
 .golso-lightbox button:focus-visible,.golso-gallery-item:focus-visible{outline:2px solid #c9b79f;outline-offset:5px}
 @media(max-width:760px){.gallery-intro{display:block;margin-bottom:30px}.gallery-intro p{margin-top:15px}.golso-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.golso-gallery-item,.golso-gallery-item:nth-child(n){grid-column:span 1;margin-top:0}.golso-gallery-item:nth-child(5n+1){grid-column:span 2}.golso-gallery-item img,.golso-gallery-item:nth-child(3n) img{height:clamp(210px,58vw,370px)}.golso-gallery-item:nth-child(5n+1) img{height:clamp(260px,75vw,430px)}.golso-lightbox{padding:55px 48px}.golso-lightbox figure{max-width:100%;width:100%}.golso-lightbox figure img{max-height:72vh}.lightbox-prev{left:8px}.lightbox-next{right:8px}.lightbox-close{top:12px;right:12px}}
 @media(prefers-reduced-motion:reduce){.golso-lightbox,.golso-gallery-item img{transition:none!important}}
+
+/* Subtle GOLSO watermark on every portfolio photograph */
+.golso-gallery-item{position:relative;isolation:isolate;overflow:hidden}
+.golso-gallery-item::after{
+  content:"";
+  position:absolute;
+  z-index:2;
+  right:18px;
+  bottom:18px;
+  width:clamp(92px,24%,180px);
+  aspect-ratio:640/300;
+  background:url("../images/golso-watermark.svg") center/contain no-repeat;
+  opacity:.30;
+  pointer-events:none;
+  filter:drop-shadow(0 1px 5px rgba(0,0,0,.14));
+}
+@media(max-width:700px){
+ .golso-gallery-item::after{right:12px;bottom:12px;width:34%;opacity:.27}
+}
