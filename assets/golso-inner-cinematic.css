@@ -147,3 +147,21 @@ body,.site-shell,main{background:#f1e8df!important;color:#33251f!important}
  .section-pad{padding:65px 0!important}
  .form-panel{padding:22px!important}
 }
+
+
+/* GOLSO signature wine accent — restrained burgundy woven into the neutral palette */
+:root{--g-wine:#793744;--g-wine-deep:#51242d;--g-wine-soft:#b77c83;--g-blush:#ead9d7}
+.eyebrow,.page-hero .eyebrow{color:var(--g-wine-soft)!important}
+.nav-link:hover,.nav-more summary:hover{color:var(--g-wine)!important}
+.btn-primary{background:var(--g-wine)!important;border-color:var(--g-wine)!important;color:#fff8f4!important}
+.btn-primary:hover{background:var(--g-wine-deep)!important;border-color:var(--g-wine-deep)!important}
+.page-hero:before{background:radial-gradient(ellipse at 82% 20%,#b77c8340,transparent 42%),linear-gradient(90deg,#0f0d0c10,#0f0d0c5c)!important}
+.content-card{border-bottom:2px solid #79374424!important}
+.content-card:hover{border-bottom-color:var(--g-wine)!important}
+.content-card h3{color:var(--g-wine-deep)!important}
+.choice-card:hover,.choice-card.selected{border-color:var(--g-wine)!important;background:var(--g-blush)!important}
+.booking-progress span{background:var(--g-wine)!important}
+.gold-rule{background:linear-gradient(90deg,transparent,#793744,#b9a58e,transparent)!important}
+.footer h4{color:#d7aeb0!important}
+.footer a:hover{color:#d7aeb0!important}
+button:focus-visible,a:focus-visible{outline-color:var(--g-wine)!important}
